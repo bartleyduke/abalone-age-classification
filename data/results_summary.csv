@@ -1,0 +1,2 @@
+project,model,learning_rate,cv_accuracy_mean,cv_accuracy_std,test_accuracy,test_balanced_accuracy,test_macro_f1,test_roc_auc
+11,Histogram gradient boosting,0.01,0.6634865554825199,0.026809176936596853,0.6296650717703349,0.6276033407888367,0.629540048206521,0.8132760419508065
